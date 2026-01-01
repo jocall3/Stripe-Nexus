@@ -1,0 +1,5 @@
+{
+  "name": "Stripe Nexus",
+  "description": "An advanced Stripe API resource explorer and AI-powered documentation assistant. Browse Stripe object schemas and get instant AI-generated code samples and insights.",
+  "requestFramePermissions": []
+}
